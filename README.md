@@ -3,4 +3,4 @@
 2. Run the app:
    `npm run dev`
 
-   [link](https://sfkportfolio.netlify.app)
+   [Live Demo](https://sfkportfolio.netlify.app)
