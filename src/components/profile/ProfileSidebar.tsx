@@ -12,7 +12,7 @@ import {
   IconMapPin,
   IconUsers,
 } from '@tabler/icons-react';
-import profilePhoto from '../../assets/profile.png';
+import profilePhoto from '../../assets/profile1.png';
 import {personalInfo} from '../../data/personal';
 import {gsap, prefersReducedMotion} from '../../lib/gsap';
 import type {GitHubUserProfile} from '../../types/portfolio';
